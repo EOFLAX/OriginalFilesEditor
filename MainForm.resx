@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the System.ComponentModel.Design.Serialization.ResXResourceWriter
+    and System.ComponentModel.Design.Serialization.ResXResourceReader classes.
+    These classes write and read the data based on the simple subset of the format described below.
+
+    The resource file has the following basic structure:
+    
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">
+        System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+    </resheader>
+    <resheader name="writer">
+        System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+    </resheader>
+    <data name="String1">Hello world!</data>
+    <data name="String2">
+        <value>Another string</value>
+        <comment>A comment</comment>
+    </data>
+    <data name="Int1" type="System.Int32, mscorlib">42</data>
+    <data name="Image1" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 encoded bytes]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 encoded bytes]</value>
+    </data>
+    
+    There are any number of <data> elements and each one represents a resource.
+    Each resource name must be unique within a .resx file. Also, the type and mimetype
+    are optional. If the type is not present, the reader will infer it.
+    The mimetype is used for binary serialized objects.
+  -->
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+</root>
